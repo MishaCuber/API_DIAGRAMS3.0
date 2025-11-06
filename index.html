@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дашборд - Статистика Белстата</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <div class="page-header">
+            <p class="page-subtitle" id="dashboard-title">
+                Загрузка данных...
+            </p>
+        </div>
+        
+        <div class="interactive-btn-container">
+            <button id="highlightInteractiveBtn" class="interactive-btn">
+                <span id="button-text-content">Выделить интерактивные элементы</span>
+                <div id="pulsation-progress-bar"></div>
+            </button>
+        </div>
+        
+        <div id="active-filters-display" class="filter-display">
+            <div class="filter-display-header">
+                <div>
+                    <h2 class="filter-display-title" style="display: inline;">Фильтры</h2>
+                    <span id="active-filters-count"></span>
+                </div>
+                <div class="filter-actions-wrapper">
+                    <button id="undo-btn" class="filter-control-btn btn-undo" title="Отменить последнее действие">
+                        <span class="btn-icon">↩</span>
+                        <span class="btn-text">отменить</span>
+                    </button>
+                    <div class="filter-controls">
+                        <button id="add-filter-btn" class="filter-control-btn btn-add" title="Активировать фильтр дашборда">
+                            <span class="btn-icon">+</span>
+                            <span class="btn-text">добавить</span>
+                        </button>
+                        <button id="clear-filters-btn" class="filter-control-btn btn-clear" title="Удалить все значения фильтров">
+                            <span class="btn-icon">○</span>
+                            <span class="btn-text">очистить</span>
+                        </button>
+                        <button id="delete-filters-btn" class="filter-control-btn btn-delete" title="Удалить все фильтры">
+                            <span class="btn-icon">×</span>
+                            <span class="btn-text">удалить</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="collapsible-content">
+                <table class="filter-table">
+                    <tbody id="active-filters-tbody"></tbody>
+                </table>
+            </div>
+            <button id="toggle-filters-btn" class="filter-toggle-btn" title="свернуть">
+                <span id="toggle-filters-icon">▲</span>
+            </button>
+        </div>
+        
+        <div class="charts-layout-container">
+            <!-- Chart containers will be added dynamically by app.js -->
+        </div>
+        
+        <div class="tooltip"></div>
+    </div>
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

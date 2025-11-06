@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Belarus Housing Construction Dashboard",
+  "description": "An interactive dashboard visualizing the total area of residential buildings commissioned in the Republic of Belarus. The application allows users to explore data by year, region, and funding source through dynamic, interactive charts and a map, based on data from Belstat.",
+  "requestFramePermissions": []
+}
